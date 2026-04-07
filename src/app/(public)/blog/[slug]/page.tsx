@@ -77,12 +77,11 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
 
                 <FadeIn delay={0.2}>
                     {post.image && (
-                        <div className="rounded-4xl overflow-hidden shadow-2xl my-12 border border-border/10">
-
+                        <div className="max-w-2xl mx-auto my-8 overflow-hidden rounded-2xl shadow-lg border border-border/5">
                             <img
                                 src={post.image}
                                 alt={post.title}
-                                className="w-full h-auto object-cover max-h-[600px] hover:scale-[1.02] transition-transform duration-700"
+                                className="w-full h-auto object-cover max-h-[350px] md:max-h-[420px] transition-all duration-700 hover:scale-[1.03]"
                             />
                         </div>
                     )}
@@ -90,8 +89,8 @@ export default async function BlogPostPage(props: BlogPostPageProps) {
 
                 <FadeIn delay={0.3}>
                     {/* Content Body */}
-                    <div className="prose prose-lg dark:prose-invert max-w-none font-sans leading-relaxed text-foreground/80 tracking-tight">
-                        <div className="whitespace-pre-wrap text-lg md:text-xl leading-relaxed">
+                    <div className="prose prose-lg dark:prose-invert max-w-none font-sans leading-relaxed text-foreground/85 tracking-tight">
+                        <div className="whitespace-pre-wrap text-[17px] md:text-lg leading-relaxed">
                             {post.description}
                         </div>
                     </div>

@@ -157,8 +157,8 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
                         </label>
                         <div className="flex flex-col gap-4">
                             {imagePreview ? (
-                                <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-border/20 group">
-                                    <img src={imagePreview} alt="Preview" className="h-full w-full object-cover transition-transform group-hover:scale-105 duration-700" />
+                                <div className="relative w-full max-h-[300px] rounded-2xl overflow-hidden border border-border/20 group flex justify-center bg-muted/10">
+                                    <img src={imagePreview} alt="Preview" className="h-full w-full object-cover max-h-[300px] transition-transform group-hover:scale-105 duration-700" />
                                     <label className="absolute bottom-4 right-4 bg-background/80 backdrop-blur-md px-4 py-2 rounded-full shadow-lg hover:bg-background transition-colors cursor-pointer text-sm font-medium">
                                         Change Image
                                         <input type="file" className="hidden" accept="image/*" onChange={handleImageChange} disabled={isSaving} />

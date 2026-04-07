@@ -133,11 +133,11 @@ export default function AdminPostViewPage({ params }: PageProps) {
             <div className="rounded-4xl border border-border/40 bg-card/30 backdrop-blur-md overflow-hidden shadow-sm">
                 {/* Featured Image */}
                 {post.image && (
-                    <div className="relative aspect-video w-full overflow-hidden">
+                    <div className="relative w-full max-h-[400px] overflow-hidden flex justify-center bg-muted/20">
                         <img 
                             src={post.image} 
                             alt={post.title}
-                            className="object-cover w-full h-full"
+                            className="object-cover w-full h-full max-h-[400px]"
                         />
                         <div className="absolute inset-0 bg-linear-to-t from-background/60 to-transparent pointer-events-none" />
                         <Badge 

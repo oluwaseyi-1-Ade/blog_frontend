@@ -108,8 +108,8 @@ export default function CreatePostPage() {
                         </label>
                         <div className="flex flex-col gap-4">
                             {imagePreview ? (
-                                <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-border/20 group">
-                                    <img src={imagePreview} alt="Preview" className="h-full w-full object-cover transition-transform group-hover:scale-105 duration-700" />
+                                <div className="relative w-full max-h-[300px] rounded-2xl overflow-hidden border border-border/20 group flex justify-center bg-muted/10">
+                                    <img src={imagePreview} alt="Preview" className="h-full w-full object-cover max-h-[300px] transition-transform group-hover:scale-105 duration-700" />
                                     <button 
                                         type="button"
                                         onClick={() => { setImageFile(null); setImagePreview(null); }}
